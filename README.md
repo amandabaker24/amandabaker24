@@ -10,6 +10,13 @@ always curious, always learning, always building.
 
  [![LinkedIn](https://img.shields.io/badge/-LinkedIn-ff69b4?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amanda-baker2/)
 
+## current projects
+
+| Project | What I’m working on |
+| --- | --- |
+| **Menoviq** | Building an all-in-one platform for restaurant management. |
+| **Marbeska** | Exploring how technology can be used in skincare. |
+
 #### Frameworks & Tools
 ![React](https://skillicons.dev/icons?i=react)
 ![Next.js](https://skillicons.dev/icons?i=nextjs)
