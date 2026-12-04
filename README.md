@@ -13,8 +13,6 @@ always curious, always learning, always building.
 #### Frameworks & Tools
 ![React](https://skillicons.dev/icons?i=react)
 ![Next.js](https://skillicons.dev/icons?i=nextjs)
-![TensorFlow](https://skillicons.dev/icons?i=tensorflow)
-![Pytorch](https://skillicons.dev/icons?i=pytorch)
 ![Aws](https://skillicons.dev/icons?i=aws)
 ![Docker](https://skillicons.dev/icons?i=docker)
 ![Vercel](https://skillicons.dev/icons?i=vercel)
@@ -28,11 +26,5 @@ always curious, always learning, always building.
 ![Html](https://skillicons.dev/icons?i=html)
 ![Css](https://skillicons.dev/icons?i=css)
 ![Sql](https://skillicons.dev/icons?i=mysql)
-
-<!--
-## Right now
-
-Add a sentence about what you’re building or learning.
--->
 
 ![Animated terminal footer displays “Thank you for visiting” and then runs exit.](./terminal-footer.gif)
