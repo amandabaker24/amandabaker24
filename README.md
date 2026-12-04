@@ -1,12 +1,14 @@
-# Hi there👋, my name is Amanda Baker
+![Animated terminal introduces Amanda Baker and shows her bio and interests.](./terminal.gif)
+
+## About
+SWE @ QuantumMed (health tech) · georgia state university grad · based in atlanta, ga.
+
+i enjoy building things from scratch, designing scalable systems, and turning ideas into products.
+currently building Menoviq, an all-in-one platform for restaurant management, and exploring the intersection of technology and skincare through Marbeska.
+
+always curious, always learning, always building.
+
  [![LinkedIn](https://img.shields.io/badge/-LinkedIn-ff69b4?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amanda-baker2/)
-
-## 👩🏻‍💻About Me
-Welcome to my little corner of the internet where I turn caffeine into code and dreams into software! I'm a recent graduate at Georgia State University and I am currently working as a SWE for a health tech startup called QuantumMed. 
-
-In my free time I love to work on my personal projects. If you want to connect and create something awesome hmu on linkedin.
-
-
 
 #### Languages
 ![Python](https://skillicons.dev/icons?i=python)
@@ -28,3 +30,11 @@ In my free time I love to work on my personal projects. If you want to connect a
 ![Vercel](https://skillicons.dev/icons?i=vercel)
 ![Postgresql](https://skillicons.dev/icons?i=postgres)
 ![Git](https://skillicons.dev/icons?i=git)
+
+<!--
+## Right now
+
+Add a sentence about what you’re building or learning.
+-->
+
+![Animated terminal footer displays “Thank you for visiting” and then runs exit.](./terminal-footer.gif)
