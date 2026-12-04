@@ -14,7 +14,10 @@ OPENING_PATH = ROOT / "terminal.gif"
 FOOTER_PATH = ROOT / "terminal-footer.gif"
 MAX_FILE_SIZE = 3_000_000
 WIDTH = 900
-OPENING_HEIGHT = 500
+OPENING_HEIGHT = 403
+OPENING_BODY_SIZE = 37
+OPENING_FIRST_BASELINE = 93
+OPENING_LINE_HEIGHT = 39
 FOOTER_HEIGHT = 234
 WINDOW_INSET = 12
 WINDOW_RADIUS = 23
@@ -117,10 +120,10 @@ def make_palette():
     return palette
 
 
-def render_frame(base, font, palette, transcript, active_command, cursor):
+def render_frame(base, font, palette, transcript, active_command, cursor, first_baseline, line_height):
     cell_width = font.getlength("M")
     max_columns = int((base.width - 2 * TEXT_LEFT) // cell_width)
-    max_rows = 1 + (base.height - WINDOW_INSET - 20 - FIRST_BASELINE) // LINE_HEIGHT
+    max_rows = 1 + (base.height - WINDOW_INSET - 20 - first_baseline) // line_height
     lines = []
 
     entries = transcript
@@ -136,7 +139,7 @@ def render_frame(base, font, palette, transcript, active_command, cursor):
     draw = ImageDraw.Draw(frame)
     for row, (text, color, indent, has_prompt) in enumerate(lines[-max_rows:]):
         x = TEXT_LEFT + indent * cell_width
-        baseline = FIRST_BASELINE + row * LINE_HEIGHT
+        baseline = first_baseline + row * line_height
         if has_prompt:
             draw.text((x, baseline), PROMPT, fill=GREEN, font=font, anchor="ls")
             draw.text(
@@ -156,15 +159,22 @@ def render_frame(base, font, palette, transcript, active_command, cursor):
     return frame.quantize(palette=palette, dither=Image.Dither.NONE)
 
 
-def make_terminal(session, height, output_path):
+def make_terminal(
+    session, height, output_path, *, body_size=BODY_SIZE,
+    first_baseline=FIRST_BASELINE, line_height=LINE_HEIGHT,
+):
     base = draw_terminal(height)
-    font = load_font(BODY_SIZE)
+    font = load_font(body_size)
     palette = make_palette()
     rng = random.Random(RANDOM_SEED)
     transcript, frames, durations = [], [], []
 
     def add_frame(duration, active_command=None, cursor=False):
-        frames.append(render_frame(base, font, palette, transcript, active_command, cursor))
+        frames.append(
+            render_frame(
+                base, font, palette, transcript, active_command, cursor, first_baseline, line_height
+            )
+        )
         durations.append(duration)
 
     for command_index, (command, outputs) in enumerate(session):
@@ -212,5 +222,12 @@ def make_terminal(session, height, output_path):
 
 
 if __name__ == "__main__":
-    make_terminal(OPENING_SESSION, OPENING_HEIGHT, OPENING_PATH)
+    make_terminal(
+        OPENING_SESSION,
+        OPENING_HEIGHT,
+        OPENING_PATH,
+        body_size=OPENING_BODY_SIZE,
+        first_baseline=OPENING_FIRST_BASELINE,
+        line_height=OPENING_LINE_HEIGHT,
+    )
     make_terminal(FOOTER_SESSION, FOOTER_HEIGHT, FOOTER_PATH)
