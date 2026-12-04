@@ -12,12 +12,13 @@ always curious, always learning, always building.
 
 ## current projects
 
-| Project | What I’m working on |
+| Personal Project | What I’m working on |
 | --- | --- |
 | **Menoviq** | Building an all-in-one platform for restaurant management. |
-| **Marbeska** | Exploring how technology can be used in skincare. |
+| **Marbeska** | Building a skincare App for my e-commerce business. |
+| **Slice** | Social media platform for sharing recipes, meal planning,etc... |
 
-#### Frameworks & Tools
+#### Tools i use for building projects
 ![React](https://skillicons.dev/icons?i=react)
 ![Next.js](https://skillicons.dev/icons?i=nextjs)
 ![Aws](https://skillicons.dev/icons?i=aws)
