@@ -35,4 +35,5 @@ always curious, always learning, always building.
 ![Css](https://skillicons.dev/icons?i=css)
 ![Sql](https://skillicons.dev/icons?i=mysql)
 
+
 ![Animated terminal footer displays “Thank you for visiting” and then runs exit.](./terminal-footer.gif)
